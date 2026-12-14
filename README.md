@@ -14,9 +14,7 @@ The projects demonstrate practical applications of chemical engineering principl
 
 ## Projects
 
-| ## Projects
-
-This repository showcases academic projects completed during my Bachelor's degree in Chemical Engineering, covering mathematical modelling, heat exchanger design, process control, optimisation and statistical analysis.
+This repository showcases academic projects completed during my Bachelor's degree in Chemical Engineering, covering mathematical modelling, heat exchanger design, process control, optimisation, statistical analysis and computational simulation.
 
 | Project | Description | Tools |
 |---|---|---|
@@ -26,6 +24,8 @@ This repository showcases academic projects completed during my Bachelor's degre
 | **Process Control Simulation** | Simulated controller responses under different operating conditions and analysed system behaviour. | MATLAB |
 | **Process Optimisation** | Bachelor's thesis project involving the modelling and optimisation of an industrial biodiesel production unit. | Excel |
 | **Statistical Analysis** | Explored introductory concepts and methods in statistical modelling and data analysis. | R |
+| **Ecosystem Simulation** | Developed a computational simulation of an ecosystem populated by animals from different species, modelling their interactions and ecosystem dynamics. | Python |
+
 ## Technical Skills
 
 - **Programming:** Python, MATLAB, R
