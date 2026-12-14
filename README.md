@@ -20,7 +20,7 @@ This repository showcases academic projects completed during my Bachelor's degre
 |---|---|---|
 | **Mathematical Modelling – Project 1** | Explored fundamental concepts and applications of mathematical modelling. | MATLAB |
 | **Mathematical Modelling – Project 2** | Continued the study and application of fundamental mathematical modelling concepts. | MATLAB |
-| **Heat Exchanger Dimensioningn** | Sizing and design of a heat exchanger under specified operating conditions. | Excel |
+| **Heat Exchanger Dimensioning** | Sizing and design of a heat exchanger under specified operating conditions. | Excel |
 | **Process Control Simulation** | Simulated controller responses under different operating conditions and analysed system behaviour. | MATLAB |
 | **Process Optimisation** | Bachelor's thesis project involving the modelling and optimisation of an industrial biodiesel production unit. | Excel |
 | **Statistical Analysis** | Explored introductory concepts and methods in statistical modelling and data analysis. | R |
